@@ -1,0 +1,260 @@
+#header {
+  background-color: #074774;
+  overflow: hidden;
+}
+
+.navbar {
+  padding: 15px 0;
+}
+
+.navbar a {
+  text-decoration: none;
+}
+
+h2.logo {
+  font-size: 28px;
+  font-weight: 400;
+  color: #fff;
+}
+
+h2.logo strong {
+  font-size: 35px;
+  color: #EDF828;
+  font-weight: 600;
+}
+
+h2.center-logo {
+  margin: 0 25px;
+}
+
+#navbarSupportedContent {
+  justify-content: center;
+}
+
+ul.navbar-nav li.nav-item {
+  margin-right: 25px;
+}
+
+ul.navbar-nav li.nav-item:last-child {
+  margin-right: 0;
+}
+
+ul.navbar-nav li.nav-item a.nav-link {
+  color: #fff;
+}
+
+.navbar-light .navbar-nav .nav-link.active, .navbar-light .navbar-nav .show > .nav-link {
+  color: #EDF828;
+}
+
+ul.navbar-nav li.nav-item a.nav-link:hover {
+  color: #EDF828;
+}
+
+body {
+  height: 100%;
+  background-image: url(../image/mountain.jpg);
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+}
+
+image {
+  width: 100%;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.5);
+  margin-top: 5%;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(253, 251, 251);
+  padding-inline: 1%;
+}
+
+ul {
+  list-style-type: none;
+}
+
+li {
+  display: inline;
+}
+
+li::marker {
+  color: rgba(97, 161, 14, 0.555);
+}
+
+img {
+  max-width: 100%;
+}
+
+.fa {
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.fa:hover {
+  opacity: 0.7;
+}
+
+.banner {
+  padding: 17%;
+  text-align: center;
+  color: white;
+}
+.banner h1 {
+  font-weight: 600;
+  font-size: 4.8rem;
+}
+.banner p {
+  color: rgb(252, 252, 252);
+  font-weight: 500;
+  font-size: 1.5rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: white;
+}
+
+p {
+  color: rgb(252, 252, 252);
+}
+
+.navigation {
+  font-weight: 400;
+  font-size: 1rem;
+}
+.navigation .row {
+  text-align: center;
+}
+
+.banner-1 {
+  padding: 5%;
+  color: white;
+}
+.banner-1 h6 {
+  color: rgb(146, 145, 144);
+  font-weight: 400;
+}
+.banner-1 p {
+  color: rgb(119, 119, 119);
+}
+.banner-1 p::first-letter {
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 2%;
+  color: white;
+}
+.banner-1 ul {
+  list-style-type: disc;
+}
+.banner-1 li {
+  display: list-item;
+  color: rgb(119, 119, 119);
+}
+
+.card-text {
+  padding-top: 5%;
+  padding-bottom: 5%;
+  text-align: center;
+}
+
+.card-image img {
+  padding-bottom: 4%;
+}
+
+.card-nav {
+  text-align: center;
+  padding-bottom: 1%;
+}
+
+.gallery-image img {
+  padding-bottom: 6%;
+}
+
+.gallery {
+  text-align: center;
+  padding-top: 10%;
+  padding-bottom: 5%;
+}
+
+.service {
+  padding: 5%;
+  color: white;
+}
+
+.service-icon {
+  display: flex;
+  gap: 3%;
+  align-items: baseline;
+}
+
+.service-image {
+  position: relative;
+  min-height: 100%;
+  min-width: 100%;
+}
+
+.img-1 {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.img-2 {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+.form-row label {
+  padding-top: 5%;
+  color: aliceblue;
+}
+.form-row textarea {
+  height: 150px;
+  width: 100%;
+}
+.form-row input {
+  border-radius: 5px;
+}
+
+.contact-icon {
+  display: flex;
+  gap: 4%;
+  color: aliceblue;
+  padding-top: 2%;
+  align-items: baseline;
+}
+
+.contact-row {
+  padding: 3%;
+}
+
+.form-row {
+  padding-right: 3%;
+}
+
+.get-in {
+  padding-top: 3%;
+}
+
+input[type=submit] {
+  background-color: #04AA6D;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}/*# sourceMappingURL=style.css.map */
